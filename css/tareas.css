@@ -1,0 +1,21 @@
+li:nth-child(even){
+    color:grey;
+}
+li:nth-child(odd){
+    color:white;
+}
+li::before{
+    content: "==>";
+    color:black;
+    font-weight: bold;
+}
+li:hover{
+    background-color:lightgray;
+    cursor: pointer;
+}
+li.hecha::after{
+    content: "\/";
+    color:green;
+    font-weight: bold;
+}
+

@@ -1,0 +1,17 @@
+a:link {
+    color:green;
+    background-color: aquamarine;
+}
+a:visited{
+    color:purple;
+    background-color: aquamarine;
+}
+a:hover{
+    color:red;
+    background-color: aquamarine;
+}
+a:active{
+    color:orange;
+    background-color: aquamarine;
+}
+
